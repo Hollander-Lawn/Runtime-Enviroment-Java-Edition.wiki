@@ -1,0 +1,1 @@
+Copyright (C) UnrealQTI 2024 
